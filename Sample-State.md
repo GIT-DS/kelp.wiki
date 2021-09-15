@@ -1,0 +1,7 @@
+{
+ users: {},
+ businesses: {},
+ reviews: {},
+ categories: {}
+
+}
