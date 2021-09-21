@@ -22,6 +22,9 @@
 | `business_id`   | integer        | not null, indexed, foreign key |
 | `created_at`    | datetime       | not null                       |
 | `updated_at`    | datetime       | not null                       |
++ `user_id` is an association to the users table
++ `business_id` is an association to the business table
+
 
 ## `businesses`
 | **Column Name** | **Data Type** | **Details**           |
@@ -58,3 +61,5 @@
 | `business_id`   | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
++ `category_id` is an association to the category table
++ `business_id` is an association to the business table
