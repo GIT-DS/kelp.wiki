@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | **Column Name**   | **Data Type** | **Details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
@@ -12,7 +12,7 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-## `Reviews`
+## `reviews`
 | **Column Name** |  **Data Type** | **Details                      |
 |-----------------|----------------|--------------------------------|
 | `id`            | integer        | not null, primary key          |
@@ -23,7 +23,7 @@
 | `created_at`    | datetime       | not null                       |
 | `updated_at`    | datetime       | not null                       |
 
-## `Businesses`
+## `businesses`
 | **Column Name** | **Data Type** | **Details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
@@ -42,7 +42,7 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-## `Categories`
+## `categories`
 | **Column Name** | **Data Type** | **Details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
@@ -50,7 +50,7 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-## `Business Categories`
+## `business_categories`
 | **Column Name** | **Data Type** | **Details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
