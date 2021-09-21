@@ -1,1 +1,20 @@
-asdasd
++ `Root`
+   + `Nav`
+   + `App`
+   + `Main`
+   + `Footer`
++ `/`
+   + `Splash Screen`
++ `/signup`
+   + `UserForm`
++ `/signin`
+   + `UserForm`
++ `/reviews/new`
+   + `ReviewForm`
++ `/reviews/:revId`
+   + `ReviewShow`
++ `/business`
+   + `BusinessIndex`
++ `business/busId`
+   + `BusinessShow`
+   + `ReviewsIndex`
