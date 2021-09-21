@@ -5,7 +5,7 @@
    1: {
       id: 1,
       username: 'Darrick',
-      email: 'darrick@darrick.com'
+      email: 'darrick@darrick.com',
       firstName: darrick,
       lastName: shin,
       zipcode: 12345,
