@@ -26,4 +26,7 @@
 * map is displayed on both the search page and the individual business pages
 * map is centered on the business location if on business page
 
-### 6. Production README (09/28/21 ~ 1 day)
+### 6. Search (09/28/21 ~ 2 days)
+* search functionality to sort by title, cost, category, location
+
+### 7. Production README (09/30/21 ~ 1 day)
