@@ -1,5 +1,5 @@
 ### 1. Deploy on Heroku (09/20/21)
-### 2. Creation, Login, Demo login (09/20/21 ~ roughly 2 days to implement)
+### 2. Account Creation, Login, Demo login (09/20/21 ~ roughly 2 days to implement)
 * User can create an account
 * User can login to created account
 * User can login into a demo login
