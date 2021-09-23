@@ -11,9 +11,13 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
++ indexed on  `username`
++ indexed on `email`
++ indexed on `session_token`
+
 
 ## `reviews`
-| **Column Name** |  **Data Type** | **Details                      |
+| **Column Name** |  **Data Type** | **Details**                    |
 |-----------------|----------------|--------------------------------|
 | `id`            | integer        | not null, primary key          |
 | `rating`        | integer        | not null                       |
@@ -22,9 +26,10 @@
 | `business_id`   | integer        | not null, indexed, foreign key |
 | `created_at`    | datetime       | not null                       |
 | `updated_at`    | datetime       | not null                       |
-+ `user_id` is an association to the users table
-+ `business_id` is an association to the business table
-
++ indexed on `user_id`
++ indexed on `business_id`
++ `user_id` references `users`
++ `business_id` refersences `businesses`
 
 ## `businesses`
 | **Column Name** | **Data Type** | **Details**           |
@@ -44,6 +49,7 @@
 | `latitude`      | float         | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
++ indexed on `title`
 
 ## `categories`
 | **Column Name** | **Data Type** | **Details**           |
@@ -61,5 +67,7 @@
 | `business_id`   | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
++ indexed on `category_id`
++ indexed on `business_id`
 + `category_id` is an association to the category table
 + `business_id` is an association to the business table
