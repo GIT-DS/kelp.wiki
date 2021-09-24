@@ -29,7 +29,7 @@
 + indexed on `user_id`
 + indexed on `business_id`
 + `user_id` references `users`
-+ `business_id` refersences `businesses`
++ `business_id` references`businesses`
 
 ## `businesses`
 | **Column Name** | **Data Type** | **Details**           |
@@ -69,5 +69,5 @@
 | `updated_at`    | datetime      | not null                       |
 + indexed on `category_id`
 + indexed on `business_id`
-+ `category_id` is an association to `categories`
-+ `business_id` is an association to `businesses`
++ `category_id` references `categories`
++ `business_id` references `businesses`
