@@ -69,5 +69,5 @@
 | `updated_at`    | datetime      | not null                       |
 + indexed on `category_id`
 + indexed on `business_id`
-+ `category_id` is an association to the category table
-+ `business_id` is an association to the business table
++ `category_id` is an association to `categories`
++ `business_id` is an association to `businesses`
